@@ -5,21 +5,21 @@
 class Terraspin < Formula
   desc "Terraform plan risk analysis — understand your infrastructure changes before you apply"
   homepage "https://github.com/terraspin/terraspin"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/terraspin/terraspin/releases/download/v0.2.0/terraspin_0.2.0_darwin_amd64.tar.gz"
-      sha256 "b208fcb980a408a0aad725a63340197016422948e3a606558f180ad9f4331034"
+      url "https://github.com/terraspin/terraspin/releases/download/v0.3.0/terraspin_0.3.0_darwin_amd64.tar.gz"
+      sha256 "090738761ce8357f0c16a848a0ce77e696bce22ad6274b54762492cf9e1b3159"
 
       define_method(:install) do
         bin.install "terraspin"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/terraspin/terraspin/releases/download/v0.2.0/terraspin_0.2.0_darwin_arm64.tar.gz"
-      sha256 "e23da4c1dd3a1936f0bb85ff41d0478997e3112fcf2ea65fe83f116580d54119"
+      url "https://github.com/terraspin/terraspin/releases/download/v0.3.0/terraspin_0.3.0_darwin_arm64.tar.gz"
+      sha256 "fa3675df75b4d1e106bc9077967eff8ba854141a425de98736332eaa06e39c20"
 
       define_method(:install) do
         bin.install "terraspin"
@@ -29,15 +29,15 @@ class Terraspin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/terraspin/terraspin/releases/download/v0.2.0/terraspin_0.2.0_linux_amd64.tar.gz"
-      sha256 "f17480c5c255c0be3ce68f8e332bc44c965bacad80382c06a25c59afe9197d08"
+      url "https://github.com/terraspin/terraspin/releases/download/v0.3.0/terraspin_0.3.0_linux_amd64.tar.gz"
+      sha256 "66d70303e900c7cb1e2f415a2983a9482e61fa5df06a6446794805f152a1772f"
       define_method(:install) do
         bin.install "terraspin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/terraspin/terraspin/releases/download/v0.2.0/terraspin_0.2.0_linux_arm64.tar.gz"
-      sha256 "27875305516eec6d4bb2c97d148b8667e6b8c185bf5b2234a8cb7bb9f85a95fa"
+      url "https://github.com/terraspin/terraspin/releases/download/v0.3.0/terraspin_0.3.0_linux_arm64.tar.gz"
+      sha256 "8f29d5f1e9a1403601a63bfb2d696da20cc08c4e8fc94692589ac5863bbd34d7"
       define_method(:install) do
         bin.install "terraspin"
       end
